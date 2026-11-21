@@ -3,7 +3,7 @@
 A multi-page Streamlit app that is both my professional portfolio and a small analytics product.
 It explores the **Palmer Penguins** dataset through an EDA gallery and an interactive dashboard.
 
-**Live app:** [paste your Streamlit URL here]
+**Live app:** https://dsml2120project2-bao6aplcoahwgxfzu3khzw.streamlit.app/
 
 ## Author
 **Adam Long**, Data Science & Machine Learning, MSU Denver
@@ -30,4 +30,4 @@ It explores the **Palmer Penguins** dataset through an EDA gallery and an intera
 All packages and versions are listed in [`requirements.txt`](requirements.txt).
 
 ## AI assistance
-I used Claude (Anthropic) to help generate data questions and draft code; I reviewed, tested and edited all content.
+I used Claude (Anthropic) to help generate data questions, draft code, and create and upload this GitHub repository; I reviewed, tested and edited all content.
