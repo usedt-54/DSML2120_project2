@@ -71,6 +71,7 @@ fig.add_trace(go.Scatter(
     mode="markers+text",
     text=NODES,
     textposition="top center",
+    textfont={"color": "#263238", "size": 13},
     hovertext=[
         f"{name}<br>Degree: {degree[name]}"
         f"<br>Betweenness: {betweenness[name]:.3f}"
