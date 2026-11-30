@@ -15,5 +15,6 @@ st.markdown(
     - **Charts Gallery**: four exploratory charts with guides and observations
     - **Dashboard**: filters, KPIs and linked charts
     - **Future Work**: next steps and reflection
+    - **Friendship Network**: a graph, centrality measures and detected communities
     """
 )
