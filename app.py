@@ -13,6 +13,7 @@ nav = st.navigation(
         st.Page("pages/2_Charts_Gallery.py", title="Charts Gallery"),
         st.Page("pages/3_Dashboard.py", title="Dashboard"),
         st.Page("pages/4_Future_Work.py", title="Future Work"),
+        st.Page("pages/5_Friendship_Network.py", title="Friendship Network"),
     ]
 )
 nav.run()
